@@ -1,0 +1,1 @@
+# Pipeline Híbrido de PDI e Deep Learning em Espaços de Cor Alternativos para Segmentação e Classificação de Lesões Cutâneas
